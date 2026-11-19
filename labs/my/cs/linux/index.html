@@ -50,6 +50,10 @@ done</div>
     type -t "$cmd"
 done | sort | uniq -c</div>
 
+    <h3>Filter file names</h3>
+       <div class="code-snippet">find . -type f -name '*.java' | grep -v '/src/test/java' | shuf -n 10</div>
+       <div class="code-snippet">| wc -l</div>
+
 </div>
 </body>
 </html>

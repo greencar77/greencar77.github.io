@@ -28,10 +28,16 @@ let global_linux_commands = {
             "com": "pwd"
         },
         {
+            "com": "shuf"
+        },
+        {
             "com": "vim"
         },
         {
             "com": "whoami"
+        },
+        {
+            "com": "wc"
         },
     ]
 };
