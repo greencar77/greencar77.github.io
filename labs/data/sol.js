@@ -1877,7 +1877,7 @@ let global_sol = {
             },
             "tags": [
                 "libs",
-                "pylib_xml",
+                "pylib_xml.etree.ElementTree",
                 "python"
             ]
         },
