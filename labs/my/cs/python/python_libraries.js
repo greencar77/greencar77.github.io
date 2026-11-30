@@ -10,6 +10,11 @@ let global_python_libraries = {
             "builtin": true,
             "homeUrl": "https://docs.python.org/3/library/xml.etree.elementtree.html"
         },
+        {
+            "id": "re",
+            "builtin": true,
+            "homeUrl": "https://docs.python.org/3/library/re.html"
+        },
 
         {
             "id": "dotenv",
@@ -31,6 +36,10 @@ let global_python_libraries = {
         {
             "id": "pandas",
             "homeUrl": "https://pandas.pydata.org/"
+        },
+        {
+            "id": "mysql",
+            "pypi": "mysql-connector-python"
         },
     ]
 };
