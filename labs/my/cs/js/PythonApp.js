@@ -26,10 +26,14 @@ class PythonApp extends CsApp {
         for (const e of sorted) {
             let li = document.createElement("li");
 
-            let a = document.createElement("a");
-            a.href = 'https://pypi.org/project/' + (e.pypi || e.id);
-            a.textContent = e.name? e.name : e.id;
-            li.appendChild(a);
+            if (e.builtin) {
+                li.appendChild(document.createTextNode(e.id));
+            } else {
+                let a = document.createElement("a");
+                a.href = 'https://pypi.org/project/' + (e.pypi || e.id);
+                a.textContent = e.name? e.name : e.id;
+                li.appendChild(a);
+            }
 
             if (e.homeUrl) {
                 li.appendChild(document.createTextNode(' '));

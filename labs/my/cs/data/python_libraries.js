@@ -1,11 +1,20 @@
 let global_python_libraries = {
     "values": [
         {
-            "id": "dotenv",
-            "pypi": "python-dotenv"
+            "id": "os",
+            "builtin": true,
+            "homeUrl": "https://docs.python.org/3/library/os.html"
         },
         {
-            "id": "os"
+            "id": "xml.etree.ElementTree",
+            "builtin": true,
+            "homeUrl": "https://docs.python.org/3/library/xml.etree.elementtree.html"
+        },
+
+        {
+            "id": "dotenv",
+            "pypi": "python-dotenv",
+            "homeUrl": "https://www.dotenv.org/"
         },
         {
             "id": "matplotlib",
