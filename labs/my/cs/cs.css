@@ -116,6 +116,7 @@ h1 {
 }
 
 .manyItems {
+    margin-top: 10px;
     column-count: 4;
 }
 
