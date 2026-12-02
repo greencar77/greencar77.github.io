@@ -1283,6 +1283,12 @@ let global_sol = {
             "data": {
                 "completed": "2026-12-02",
                 "labId": "O64AYB",
+                "tags": [
+                    "springboot",
+                    "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
+                    "mvndep_org.springframework.boot:spring-boot-starter-json",
+                    "mvndep_org.org.springframework.kafka:spring-kafka"
+                ],
                 "docker": {
                     "image": [
                         "confluentinc/cp-zookeeper",
@@ -1298,9 +1304,13 @@ let global_sol = {
                 "import_org.springframework.context.annotation.Bean",
                 "import_org.springframework.context.annotation.Configuration",
                 "import_org.springframework.kafka.core.KafkaTemplate",
+                "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
                 "import_org.springframework.scheduling.annotation.Scheduled",
                 "java",
-                "spring"
+                "mvndep_org.org.springframework.kafka:spring-kafka",
+                "mvndep_org.springframework.boot:spring-boot-starter-json",
+                "spring",
+                "springboot"
             ]
         },
         {
