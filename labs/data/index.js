@@ -617,6 +617,20 @@ let global_index = {
         },
         {
             "type": "simple",
+            "id": "O64AYB",
+            "path": "java/spring/_simple/kafkafilter",
+            "lang": [
+                "en"
+            ],
+            "tags": [
+                "java",
+                "lang_en",
+                "spring"
+            ],
+            "title": "SpringBoot Kafka RecordFilterStrategy"
+        },
+        {
+            "type": "simple",
             "id": "AFCAJ1",
             "path": "java/spring/_simple/kafka",
             "lang": [

@@ -1279,6 +1279,31 @@ let global_sol = {
             ]
         },
         {
+            "path": "java/spring/kafkafilter",
+            "data": {
+                "completed": "2026-12-02",
+                "labId": "O64AYB",
+                "docker": {
+                    "image": [
+                        "confluentinc/cp-zookeeper",
+                        "confluentinc/cp-kafka"
+                    ]
+                }
+            },
+            "tags": [
+                "docker_image_confluentinc/cp-kafka",
+                "docker_image_confluentinc/cp-zookeeper",
+                "gradle",
+                "import_org.springframework.boot.autoconfigure.SpringBootApplication",
+                "import_org.springframework.context.annotation.Bean",
+                "import_org.springframework.context.annotation.Configuration",
+                "import_org.springframework.kafka.core.KafkaTemplate",
+                "import_org.springframework.scheduling.annotation.Scheduled",
+                "java",
+                "spring"
+            ]
+        },
+        {
             "path": "java/spring/mvcdemo",
             "data": {
                 "completed": "2026-04-21",
