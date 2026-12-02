@@ -180,6 +180,10 @@ let global_spring_types = {
         {
             "canonical": "org.springframework.test.web.reactive.server.WebTestClient",
             "type": "interface"
+        },
+        {
+            "canonical": "org.springframework.kafka.listener.adapter.RecordFilterStrategy",
+            "type": "interface"
         }
     ]
 };
