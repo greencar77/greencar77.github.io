@@ -1303,6 +1303,8 @@ let global_sol = {
                 "import_org.springframework.boot.autoconfigure.SpringBootApplication",
                 "import_org.springframework.context.annotation.Bean",
                 "import_org.springframework.context.annotation.Configuration",
+                "import_org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory",
+                "import_org.springframework.kafka.core.ConsumerFactory",
                 "import_org.springframework.kafka.core.KafkaTemplate",
                 "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
                 "import_org.springframework.scheduling.annotation.Scheduled",
