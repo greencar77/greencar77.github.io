@@ -192,6 +192,10 @@ let global_spring_types = {
         {
             "canonical": "org.springframework.kafka.core.ConsumerFactory",
             "type": "interface"
+        },
+        {
+            "canonical": "org.springframework.kafka.core.MicrometerProducerListener",
+            "type": "class"
         }
     ]
 };
