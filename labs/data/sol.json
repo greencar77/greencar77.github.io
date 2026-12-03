@@ -1300,6 +1300,45 @@
                 "docker_image_confluentinc/cp-kafka",
                 "docker_image_confluentinc/cp-zookeeper",
                 "gradle",
+                "import_org.springframework.beans.factory.annotation.Value",
+                "import_org.springframework.boot.autoconfigure.SpringBootApplication",
+                "import_org.springframework.context.annotation.Bean",
+                "import_org.springframework.context.annotation.Configuration",
+                "import_org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory",
+                "import_org.springframework.kafka.core.ConsumerFactory",
+                "import_org.springframework.kafka.core.KafkaTemplate",
+                "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
+                "import_org.springframework.scheduling.annotation.Scheduled",
+                "java",
+                "mvndep_org.org.springframework.kafka:spring-kafka",
+                "mvndep_org.springframework.boot:spring-boot-starter-json",
+                "spring",
+                "springboot"
+            ]
+        },
+        {
+            "path": "java/spring/kafkafilter-metrics",
+            "data": {
+                "completed": "2026-12-03",
+                "labId": "FG9Z9Q",
+                "tags": [
+                    "springboot",
+                    "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
+                    "mvndep_org.springframework.boot:spring-boot-starter-json",
+                    "mvndep_org.org.springframework.kafka:spring-kafka"
+                ],
+                "docker": {
+                    "image": [
+                        "confluentinc/cp-zookeeper",
+                        "confluentinc/cp-kafka"
+                    ]
+                }
+            },
+            "tags": [
+                "docker_image_confluentinc/cp-kafka",
+                "docker_image_confluentinc/cp-zookeeper",
+                "gradle",
+                "import_org.springframework.beans.factory.annotation.Value",
                 "import_org.springframework.boot.autoconfigure.SpringBootApplication",
                 "import_org.springframework.context.annotation.Bean",
                 "import_org.springframework.context.annotation.Configuration",
