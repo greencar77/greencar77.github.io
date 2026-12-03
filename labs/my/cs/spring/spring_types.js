@@ -174,15 +174,23 @@ let global_spring_types = {
             "type": "@interface"
         },
         {
-            "canonical": "org.springframework.kafka.core.KafkaTemplate",
-            "type": "class"
-        },
-        {
             "canonical": "org.springframework.test.web.reactive.server.WebTestClient",
             "type": "interface"
         },
         {
+            "canonical": "org.springframework.kafka.core.KafkaTemplate",
+            "type": "class"
+        },
+        {
             "canonical": "org.springframework.kafka.listener.adapter.RecordFilterStrategy",
+            "type": "interface"
+        },
+        {
+            "canonical": "org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory",
+            "type": "class"
+        },
+        {
+            "canonical": "org.springframework.kafka.core.ConsumerFactory",
             "type": "interface"
         }
     ]
