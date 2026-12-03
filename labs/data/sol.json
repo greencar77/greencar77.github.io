@@ -1345,6 +1345,7 @@
                 "import_org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory",
                 "import_org.springframework.kafka.core.ConsumerFactory",
                 "import_org.springframework.kafka.core.KafkaTemplate",
+                "import_org.springframework.kafka.core.MicrometerProducerListener",
                 "import_org.springframework.kafka.listener.adapter.RecordFilterStrategy",
                 "import_org.springframework.scheduling.annotation.Scheduled",
                 "java",
