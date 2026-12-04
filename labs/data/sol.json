@@ -1464,6 +1464,28 @@
             ]
         },
         {
+            "path": "java/spring/schedcon",
+            "data": {
+                "completed": "2026-12-04",
+                "labId": "HPX0B0",
+                "tags": [
+                    "springboot",
+                    "springboot_4.2.0",
+                    "spring",
+                    "gradle"
+                ]
+            },
+            "tags": [
+                "gradle",
+                "import_org.springframework.boot.autoconfigure.SpringBootApplication",
+                "import_org.springframework.scheduling.annotation.Scheduled",
+                "java",
+                "spring",
+                "springboot",
+                "springboot_4.2.0"
+            ]
+        },
+        {
             "path": "java/spring/springboot-jsp-db",
             "data": {
                 "completed": "2026-07-08",

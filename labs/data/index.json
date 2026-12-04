@@ -718,6 +718,20 @@
         },
         {
             "type": "simple",
+            "id": "HPX0B0",
+            "path": "java/spring/_simple/schedcon",
+            "lang": [
+                "en"
+            ],
+            "tags": [
+                "java",
+                "lang_en",
+                "spring"
+            ],
+            "title": "Spring @Scheduled options"
+        },
+        {
+            "type": "simple",
             "id": "K204NK",
             "path": "java/spring/_simple/simple",
             "lang": [
