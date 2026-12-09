@@ -1665,6 +1665,26 @@ let global_sol = {
             ]
         },
         {
+            "path": "nix/imports",
+            "data": {
+                "completed": "2026-12-09",
+                "labId": "VE364D",
+                "tags": [
+                    "nix_com_grep",
+                    "nix_com_cut",
+                    "nix_com_sort",
+                    "nix_com_uniq"
+                ]
+            },
+            "tags": [
+                "nix",
+                "nix_com_cut",
+                "nix_com_grep",
+                "nix_com_sort",
+                "nix_com_uniq"
+            ]
+        },
+        {
             "path": "nodejs/angular/some",
             "data": {
                 "completed": "2026-07-23",

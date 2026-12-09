@@ -1255,6 +1255,18 @@
             "title": "OpenAI Chat Bot"
         },
         {
+            "type": "simple",
+            "id": "VE364D",
+            "path": "_simple/imports",
+            "lang": [
+                "en"
+            ],
+            "tags": [
+                "lang_en"
+            ],
+            "title": "Extract Java import statement list"
+        },
+        {
             "type": "special",
             "id": "HITYTE",
             "url": "https://adventofcode.com/2024/day/1",
