@@ -39,5 +39,14 @@ let global_linux_commands = {
         {
             "com": "wc"
         },
+        {
+            "com": "cut"
+        },
+        {
+            "com": "uniq"
+        },
+        {
+            "com": "sort"
+        },
     ]
 };
