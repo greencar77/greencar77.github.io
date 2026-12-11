@@ -16,11 +16,23 @@
                 "completed": "2026-12-11",
                 "labId": "ULW26U",
                 "tags": [
-                    "python"
+                    "python",
+                    "pylib_math",
+                    "pylib_random",
+                    "pylib_datetime",
+                    "pylib_fractions",
+                    "pylib_pathlib",
+                    "pylib_reportlab"
                 ]
             },
             "tags": [
                 "ai",
+                "pylib_datetime",
+                "pylib_fractions",
+                "pylib_math",
+                "pylib_pathlib",
+                "pylib_random",
+                "pylib_reportlab",
                 "python"
             ]
         },
