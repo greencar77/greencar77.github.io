@@ -1,6 +1,16 @@
 let global_sol = {
     "values": [
         {
+            "path": "ai/hello",
+            "data": {
+                "completed": "2026-12-11",
+                "labId": "NPFZCX"
+            },
+            "tags": [
+                "ai"
+            ]
+        },
+        {
             "path": "db/mysql_queries",
             "data": {
                 "completed": "2026-07-15",

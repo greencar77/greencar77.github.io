@@ -2,6 +2,19 @@
     "values": [
         {
             "type": "simple",
+            "id": "NPFZCX",
+            "path": "ai/_simple/hello",
+            "lang": [
+                "en"
+            ],
+            "tags": [
+                "ai",
+                "lang_en"
+            ],
+            "title": "AI Prompts basics"
+        },
+        {
+            "type": "simple",
             "id": "AJ25KW",
             "path": "db/_simple/mysql_queries",
             "lang": [
