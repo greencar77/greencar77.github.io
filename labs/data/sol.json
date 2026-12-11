@@ -11,6 +11,20 @@
             ]
         },
         {
+            "path": "ai/math-quadr",
+            "data": {
+                "completed": "2026-12-11",
+                "labId": "ULW26U",
+                "tags": [
+                    "python"
+                ]
+            },
+            "tags": [
+                "ai",
+                "python"
+            ]
+        },
+        {
             "path": "db/mysql_queries",
             "data": {
                 "completed": "2026-07-15",

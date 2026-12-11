@@ -15,6 +15,19 @@
         },
         {
             "type": "simple",
+            "id": "ULW26U",
+            "path": "ai/_simple/quadratic",
+            "lang": [
+                "en"
+            ],
+            "tags": [
+                "ai",
+                "lang_en"
+            ],
+            "title": "AI prompt for Quadratic Equations"
+        },
+        {
+            "type": "simple",
             "id": "AJ25KW",
             "path": "db/_simple/mysql_queries",
             "lang": [
